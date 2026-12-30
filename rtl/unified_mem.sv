@@ -19,7 +19,7 @@ module unified_mem #(
             rdata= 32'h0000_0000;
     end
 
-    // Synchronous write with reset and bounds guard
+    
     always_ff @(posedge clk) begin
         if (rst_n && mem_wr && (addr < WORDS)) begin
             mem[addr]<= wdata;
